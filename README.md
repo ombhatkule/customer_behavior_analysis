@@ -32,3 +32,4 @@ Python (Pandas), Jupyter Notebook, MySQL, SQLAlchemy, Power BI
 - Young Adults contribute the highest purchase amount.
 - About 60% of customers are not subscribed, which is an opportunity for 
   subscription growth.
+<img width="1268" height="686" alt="Screenshot 2026-12-11 214943" src="https://github.com/user-attachments/assets/acbbcab4-4fdd-482a-826d-3e2c9854ee34" />
